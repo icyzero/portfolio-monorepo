@@ -1,0 +1,14 @@
+
+casa_env/
+data/*.ms/
+data/*.ms.tar
+*.log
+logs/*.log
+__pycache__/
+*.pyc
+outputs/debug_runs/**/*.image
+outputs/debug_runs/**/*.residual
+outputs/debug_runs/**/*.psf
+outputs/debug_runs/**/*.pb
+outputs/debug_runs/**/*.model
+outputs/debug_runs/**/*.sumwt
